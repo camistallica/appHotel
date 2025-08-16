@@ -1,0 +1,25 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>confirmacao-reserva</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+ <ion-card>
+    <ion-card-content>
+      <h2>sua reserva está agendada!</h2>
+      <p>
+        aguardando o pagamento de:
+        <strong>R$ {{ total }}</strong> para confirmar sua estadia!
+      </p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button expand="block" color="success" (click)="verLista()">
+    Ver orçamentos
+  </ion-button>
+
+  <ion-button expand="block" (click)="novaReserva()">
+    Nova reserva
+  </ion-button>
+</ion-content>

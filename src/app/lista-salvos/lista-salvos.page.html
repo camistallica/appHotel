@@ -1,0 +1,29 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>lista-salvos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+<ion-list *ngIf="orcamentos.length > 0; else vazio">
+    <ion-item *ngFor="let item of orcamentos; let i = index">
+      <ion-label>
+        <p>Diária: R$ {{ item.diaria }}</p>
+        <p>Dias: {{ item.dias }}</p>
+        <p>Total: R$ {{ item.total }}</p>
+        <p><small>{{ item.data }}</small></p>
+      </ion-label>
+      <ion-button color="danger" slot="end" (click)="excluir(i)">
+        Excluir
+      </ion-button>
+    </ion-item>
+  </ion-list>
+
+  <ng-template #vazio>
+  <ion-text color="medium">
+    Nenhum orçamento salvo.
+  </ion-text>
+</ng-template>
+
+    <ion-button expand="block" (click)="voltar()">Voltar</ion-button>
+</ion-content>

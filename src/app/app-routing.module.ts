@@ -11,6 +11,18 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full'
   },
+  {
+    path: 'detalhes-orcamento',
+    loadChildren: () => import('./detalhes-orcamento/detalhes-orcamento.module').then( m => m.DetalhesOrcamentoPageModule)
+  },
+  {
+    path: 'confirmacao-reserva',
+    loadChildren: () => import('./confirmacao-reserva/confirmacao-reserva.module').then( m => m.ConfirmacaoReservaPageModule)
+  },
+  {
+    path: 'lista-salvos',
+    loadChildren: () => import('./lista-salvos/lista-salvos.module').then( m => m.ListaSalvosPageModule)
+  },
 ];
 
 @NgModule({

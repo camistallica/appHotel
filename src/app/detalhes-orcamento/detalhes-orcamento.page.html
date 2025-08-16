@@ -1,0 +1,17 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>detalhes-orcamento</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+<ion-card>
+  <ion-card-content>
+    <p>Valor da diária: R$ {{ diaria }}</p>
+    <p>Quantidade de dias: {{ dias }}</p>
+    <p><strong>Total: R$ {{ total }}</strong></p>
+  </ion-card-content>
+</ion-card>
+<ion-button expand="block" (click)="voltar()">Voltar</ion-button>
+<ion-button expand="block" color="success" (click)="confirmar()">Confirmar</ion-button>
+</ion-content>
