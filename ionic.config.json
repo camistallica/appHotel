@@ -1,0 +1,7 @@
+{
+  "name": "appReservas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
